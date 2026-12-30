@@ -20,6 +20,7 @@ export default function Layout({ children, title, description }: Props) {
         <title>{pageTitle}</title>
         <meta name="description" content={desc} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="google-site-verification" content="aYhJw8voy8YhZW9eQoXmDU3YM86matn3GyATMDLmYjU" />
       </Head>
       <div className="flex min-h-screen flex-col">
         <Navbar />
