@@ -44,6 +44,9 @@ export default function Document() {
         <meta name="geo.placename" content="مصر" />
         <meta name="language" content="Arabic" />
 
+        {/* Google Search Console Verification */}
+        <meta name="google-site-verification" content="aYhJw8voy8YhZW9eQoXmDU3YM86matn3GyATMDLmYjU" />
+
         {/* JSON-LD Structured Data */}
         <script
           type="application/ld+json"
