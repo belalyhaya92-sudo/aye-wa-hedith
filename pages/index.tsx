@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Head from "next/head";
 import Layout from "../components/Layout";
 import { COUNTRIES, packagePrice, TELEGRAM } from "../lib/config";
 
@@ -33,6 +34,9 @@ const FLAG: Record<string, string> = { EG: "🇪🇬", SA: "🇸🇦", AE: "🇦
 export default function Home() {
   return (
     <Layout>
+      <Head>
+        <meta name="google-site-verification" content="aYhJw8voy8YhZW9eQoXmDU3YM86matn3GyATMDLmYjU" />
+      </Head>
       {/* JSON-LD for homepage */}
       <script
         type="application/ld+json"
