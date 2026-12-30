@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aye-wa-hedith.vercel.app/sitemap.xml
