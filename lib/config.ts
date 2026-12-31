@@ -67,7 +67,7 @@ const EG_PACKAGES: PkgInput[] = [
   {
     id: "basic",
     name: "الأساسية الشهرية",
-    tagline: "4 حصص × 60 دقيقة — حفظ وتجويد — 4 ساعات",
+    tagline: "4 حصص × 60 دقيقة — 4 ساعات",
     track: "مدمج",
     sessions: 4,
     durationMinutes: 60,
@@ -78,7 +78,7 @@ const EG_PACKAGES: PkgInput[] = [
   {
     id: "premium",
     name: "الممتازة الشهرية",
-    tagline: "6 حصص × 60 دقيقة — حفظ وتجويد — 6 ساعات",
+    tagline: "6 حصص × 60 دقيقة — 6 ساعات",
     track: "مدمج",
     sessions: 6,
     durationMinutes: 60,
@@ -123,7 +123,7 @@ function monthly3(currency: string, prices: [number, number, number]): Pkg[] {
     {
       id: "basic",
       name: "الأساسية الشهرية",
-      tagline: "4 حصص × 60 دقيقة — حفظ وتجويد — 4 ساعات",
+      tagline: "4 حصص × 60 دقيقة — 4 ساعات",
       track: "مدمج",
       sessions: 4,
       durationMinutes: 60,
@@ -134,7 +134,7 @@ function monthly3(currency: string, prices: [number, number, number]): Pkg[] {
     {
       id: "premium",
       name: "الممتازة الشهرية",
-      tagline: "6 حصص × 60 دقيقة — حفظ وتجويد — 6 ساعات",
+      tagline: "6 حصص × 60 دقيقة — 6 ساعات",
       track: "مدمج",
       sessions: 6,
       durationMinutes: 60,
