@@ -146,9 +146,9 @@ export default function Home() {
                   {basic.sessions} حصة × {basic.durationMinutes} دقيقة = {basic.hours} ساعة شهرياً
                 </p>
                 <ul className="space-y-2 text-[12px] text-secondary-text mb-7 flex-1" role="list">
-                  <li>• حفظ وتجويد — مسار مدمج برواية حفص عن عاصم</li>
+                  <li>• برواية حفص عن عاصم</li>
                   <li>• حصة فردية مباشرة 1 مع 1</li>
-                  <li>• تقرير تقدم مفصل بعد كل حصة على التليجرام</li>
+                  <li>• تقرير تقدم مفصل بعد كل حصة</li>
                   <li>• مواعيد مرنة تناسب دولتك ومنطقتك الزمنية</li>
                   <li>• معلم مجاز بالسند المتصل</li>
                 </ul>

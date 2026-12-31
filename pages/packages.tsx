@@ -131,7 +131,6 @@ export default function Packages() {
                   <h3 className="font-amiri text-2xl font-bold text-base-brown">{p.name}</h3>
                   <p className="text-[13px] text-secondary-text">{p.tagline}</p>
                   <p className="mt-1 text-xs text-secondary-text">
-                    {p.track === "مدمج" ? "حفظ وتجويد — مسار مدمج" : p.track === "حفظ" ? "مسار حفظ" : "مسار تجويد"} •
                     برواية حفص عن عاصم
                   </p>
                 </div>
@@ -151,7 +150,7 @@ export default function Packages() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-highlight font-bold" aria-hidden="true">✓</span>
-                    <span>تقرير تقدم مفصل بعد كل حصة على التليجرام</span>
+                    <span>تقرير تقدم مفصل بعد كل حصة</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-highlight font-bold" aria-hidden="true">✓</span>
