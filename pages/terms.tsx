@@ -48,7 +48,7 @@ export default function Terms() {
           <h2 id="term-2" className="font-amiri text-2xl text-base-brown mb-4">٢) الباقات والحصص</h2>
           <div className="rounded-2xl border border-calm bg-white/70 backdrop-blur p-6 space-y-3 text-secondary-text">
             <ul className="list-disc list-inside space-y-2">
-              <li>الباقات شهرية (تُجدد شهرياً) أو سنوية (خصم 17–20%)، والأسعار بالعملة المحلية لـ 9 دول عربية.</li>
+              <li>الباقات شهرية (تُجدد شهرياً) أو سنوية (خصم 17–20%)، والأسعار بالعملة المحلية لـ 10 دول عربية.</li>
               <li>كل باقة تحدد: عدد الحصص أسبوعياً، مدة الحصة (30/45/60 دقيقة)، المسار (حفظ/تجويد/مدمج).</li>
               <li>الحصص فردية 1:1 فقط، مباشرة عبر Google Meet/Zoom، وغير مسجلة.</li>
               <li>المعلم ثابت للطالب ما لم يطلب الطالب تغييره أو لظروف قاهرة.</li>

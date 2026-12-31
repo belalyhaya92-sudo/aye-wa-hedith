@@ -5,7 +5,7 @@ import Layout from "../components/Layout";
 import { COUNTRIES, CountryCode, packagePrice, TELEGRAM } from "../lib/config";
 
 const FLAG: Record<string, string> = {
-  EG: "🇪🇬", SA: "🇸🇦", AE: "🇦🇪", KW: "🇰🇼", QA: "🇶🇦",
+  EG: "🇪🇬", LY: "🇱🇾", SA: "🇸🇦", AE: "🇦🇪", KW: "🇰🇼", QA: "🇶🇦",
   BH: "🇧🇭", OM: "🇴🇲", JO: "🇯🇴", IQ: "🇮🇶",
 };
 
@@ -32,11 +32,11 @@ export default function Packages() {
     <Layout title="الباقات والأسعار | أكاديمية آية وحديث">
       <Head>
         <title>الباقات والأسعار | أكاديمية آية وحديث - حفظ القرآن والتجويد أونلاين</title>
-        <meta name="description" content="باقات شهرية وسنوية لحفظ القرآن والتجويد برواية حفص عن عاصم في أكاديمية آية وحديث. أسعار بالعملة المحلية لـ 9 دول عربية. حصة فردية 1:1، معلم مجاز بالسند، تقارير أسبوعية، حصة تجريبية مجانية." />
+        <meta name="description" content="باقات شهرية وسنوية لحفظ القرآن والتجويد برواية حفص عن عاصم في أكاديمية آية وحديث. أسعار بالعملة المحلية لـ 10 دول عربية. حصة فردية 1:1، معلم مجاز بالسند، تقارير أسبوعية، حصة تجريبية مجانية." />
         <meta name="keywords" content="باقات حفظ القرآن, أسعار تجويد القرآن, باقات أكاديمية قرآن, حفص عن عاصم, معلم قرآن خاص, أسعار قرآن أونلاين" />
         <link rel="canonical" href="https://aye-wa-hedith.vercel.app/packages" />
         <meta property="og:title" content="الباقات والأسعار | أكاديمية آية وحديث" />
-        <meta property="og:description" content="باقات حفظ القرآن والتجويد بالعملة المحلية لـ 9 دول. حصة فردية، معلم بالسند، تقارير أسبوعية، تجربة مجانية." />
+        <meta property="og:description" content="باقات حفظ القرآن والتجويد بالعملة المحلية لـ 10 دول. حصة فردية، معلم بالسند، تقارير أسبوعية، تجربة مجانية." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://aye-wa-hedith.vercel.app/packages" />
         <meta property="og:image" content="https://aye-wa-hedith.vercel.app/brand/logo.jpeg" />
@@ -56,12 +56,12 @@ export default function Packages() {
                 "name": "أكاديمية آية وحديث",
                 "url": "https://aye-wa-hedith.vercel.app"
               },
-              "areaServed": ["EG", "SA", "AE", "KW", "QA", "BH", "OM", "JO", "IQ"],
+              "areaServed": ["EG", "LY", "SA", "AE", "KW", "QA", "BH", "OM", "JO", "IQ"],
               "offers": country.packages.map((p) => ({
                 "@type": "Offer",
                 "name": p.name,
                 "description": `${p.sessions} حصة × ${p.durationMinutes} دقيقة = ${p.hours} ساعة. ${p.track === "مدمج" ? "حفظ وتجويد" : p.track}. معلم مجاز بالسند، تقارير أسبوعية.`,
-                "priceCurrency": p.currency === "ج.م" ? "EGP" : p.currency === "ر.س" ? "SAR" : p.currency === "د.إ" ? "AED" : p.currency === "د.ك" ? "KWD" : p.currency === "ر.ق" ? "QAR" : p.currency === "ر.ع" ? "OMR" : p.currency === "د.ب" ? "BHD" : p.currency === "د.أ" ? "JOD" : "IQD",
+                "priceCurrency": p.currency,
                 "price": p.price,
                 "availability": "https://schema.org/InStock",
                 "url": "https://aye-wa-hedith.vercel.app/packages"
@@ -131,7 +131,7 @@ export default function Packages() {
                   <h3 className="font-amiri text-2xl font-bold text-base-brown">{p.name}</h3>
                   <p className="text-[13px] text-secondary-text">{p.tagline}</p>
                   <p className="mt-1 text-xs text-secondary-text">
-                    {p.track === "مدمج" ? "حفظ وتجويد — مسار مدمج" : p.track === "حفظ" ? "حفظ فقط" : "تجويد فقط"} •
+                    {p.track === "مدمج" ? "حفظ وتجويد — مسار مدمج" : p.track === "حفظ" ? "مسار حفظ" : "مسار تجويد"} •
                     برواية حفص عن عاصم
                   </p>
                 </div>

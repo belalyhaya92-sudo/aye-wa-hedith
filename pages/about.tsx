@@ -78,7 +78,7 @@ export default function About() {
                 <span className="text-highlight">✦</span> تيسير لكل الأعمار
               </h3>
               <p className="text-secondary-text">
-                من 5 سنوات للبالغين، مواعيد مرنة تناسب 9 دول عربية (مصر، السعودية، الإمارات،
+                من 5 سنوات للبالغين، مواعيد مرنة تناسب 10 دول عربية (مصر، ليبيا، السعودية، الإمارات،
                 الكويت، قطر، عُمان، البحرين، الأردن، العراق) مع فارق التوقيت.
               </p>
             </article>
@@ -122,15 +122,13 @@ export default function About() {
         </section>
 
         <section className="mb-14" aria-labelledby="values-title">
-          <h2 id="values-title" className="font-amiri text-3xl text-base-brown text-center mb-8">قيمنا</h2>
-          <div className="grid gap-4 md:grid-cols-3">
+          <h2 id="values-title" className="font-amiri text-3xl text-base-brown text-center mb-8">القيم التي نتبعها</h2>
+          <div className="grid gap-4 md:grid-cols-2">
             {[
               { icon: "🤲", title: "إخلاص", text: "نعمل لوجه الله، ونلتزم بأمانة النقل عن النبي ﷺ" },
               { icon: "🏆", title: "إتقان", text: "لا نرضى بالدون — كل حرف بمخرجه، كل مدّ بقدرته" },
               { icon: "🤝", title: "أمانة", text: "شفافية تامة مع الأهالي، لا وعود كاذبة، لا إجازات غير مستحقة" },
-              { icon: "🌍", title: "شمول", text: "نخدم كل الأعمار، كل المستويات، كل الدول العربية بلا استثناء" },
               { icon: "📚", title: "تعلم مستمر", text: "معلمونا في تطوير دائم: تدريبات شهرية، مراجعة أقران، إشراف علمي" },
-              { icon: "💚", title: "رحمة", text: "نربي بالحب والصبر — الطالب أمانة في أعناقنا" },
             ].map((v) => (
               <article key={v.title} className="rounded-2xl border border-calm bg-white/70 backdrop-blur p-5 text-center">
                 <div className="text-3xl mb-2" aria-hidden="true">{v.icon}</div>

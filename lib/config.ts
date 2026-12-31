@@ -36,7 +36,7 @@ export type Pkg = {
 };
 
 export type CountryCode =
-  | "EG" | "SA" | "AE" | "KW" | "QA" | "BH" | "OM"
+  | "EG" | "LY" | "SA" | "AE" | "KW" | "QA" | "BH" | "OM"
   | "JO" | "IQ";
 
 export type CountryInfo = {
@@ -57,7 +57,7 @@ const EG_PACKAGES: PkgInput[] = [
   {
     id: "half-month",
     name: "المخففة الشهرية",
-    tagline: "4 حصص × 30 دقيقة — حفظ فقط — 2 ساعة",
+    tagline: "4 حصص × 30 دقيقة — 2 ساعة",
     track: "حفظ",
     sessions: 4,
     durationMinutes: 30,
@@ -113,7 +113,7 @@ function monthly3(currency: string, prices: [number, number, number]): Pkg[] {
     {
       id: "half-month",
       name: "المخففة الشهرية",
-      tagline: "4 حصص × 30 دقيقة — حفظ فقط — 2 ساعة",
+      tagline: "4 حصص × 30 دقيقة — 2 ساعة",
       track: "حفظ",
       sessions: 4,
       durationMinutes: 30,
@@ -176,6 +176,13 @@ export const COUNTRIES: CountryInfo[] = [
     currency: "ج.م",
     currencyName: "جنيه مصري",
     packages: [...withCurrency("EGP", EG_PACKAGES)],
+  },
+  {
+    code: "LY",
+    name: "ليبيا",
+    currency: "د.ل",
+    currencyName: "دينار ليبي",
+    packages: [...withCurrency("LYD", EG_PACKAGES)],
   },
   {
     code: "SA",

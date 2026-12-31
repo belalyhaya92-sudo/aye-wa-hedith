@@ -71,7 +71,7 @@ export default function Home() {
           </h1>
           <p className="mt-6 text-lg text-secondary-text max-w-2xl mx-auto">
             أكاديمية آية وحديث: حفظ القرآن الكريم والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند المتصل.
-            متابعة دقيقة، تقارير أسبوعية على التليجرام، مواعيد مرنة تناسب ٩ دول عربية.
+            متابعة دقيقة، تقارير أسبوعية على التليجرام، مواعيد مرنة تناسب ١٠ دول عربية.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-4">
             <a
@@ -90,7 +90,7 @@ export default function Home() {
             </Link>
           </div>
           <p className="mt-4 text-sm text-secondary-text">
-            متاح في: مصر 🇪🇬 • السعودية 🇸🇦 • الإمارات 🇦🇪 • الكويت 🇰🇼 • قطر 🇶🇦 • عُمان 🇴🇲 • البحرين 🇧🇭 • الأردن 🇯🇴 • العراق 🇮🇶
+            متاح في: مصر 🇪🇬 • ليبيا 🇱🇾 • السعودية 🇸🇦 • الإمارات 🇦🇪 • الكويت 🇰🇼 • قطر 🇶🇦 • عُمان 🇴🇲 • البحرين 🇧🇭 • الأردن 🇯🇴 • العراق 🇮🇶
           </p>
         </div>
       </section>
@@ -167,7 +167,7 @@ export default function Home() {
             href="/packages"
             className="inline-block rounded-full border-2 border-highlight px-8 py-3 font-bold text-highlight transition hover:bg-highlight hover:text-white"
           >
-            عرض باقات باقي الدول العربية (الكويت، قطر، عُمان، البحرين، الأردن، العراق)
+            عرض باقات باقي الدول العربية (ليبيا، الكويت، قطر، عُمان، البحرين، الأردن، العراق)
           </Link>
         </div>
       </section>
@@ -197,7 +197,7 @@ export default function Home() {
             <div className="text-secondary-text">طالب مسجل</div>
           </div>
           <div className="rounded-2xl bg-white/70 backdrop-blur p-5 border border-calm">
-            <div className="font-amiri text-3xl font-bold text-highlight">٩</div>
+            <div className="font-amiri text-3xl font-bold text-highlight">١٠</div>
             <div className="text-secondary-text">دول عربية</div>
           </div>
           <div className="rounded-2xl bg-white/70 backdrop-blur p-5 border border-calm">
