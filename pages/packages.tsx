@@ -32,8 +32,8 @@ export default function Packages() {
     <Layout title="الباقات والأسعار | أكاديمية آية وحديث">
       <Head>
         <title>الباقات والأسعار | أكاديمية آية وحديث - حفظ القرآن والتجويد أونلاين</title>
-        <meta name="description" content="باقات شهرية وسنوية لحفظ القرآن والتجويد برواية حفص عن عاصم في أكاديمية آية وحديث. أسعار بالعملة المحلية لـ 10 دول عربية. حصة فردية 1:1، معلم مجاز بالسند، تقارير أسبوعية، حصة تجريبية مجانية." />
-        <meta name="keywords" content="باقات حفظ القرآن, أسعار تجويد القرآن, باقات أكاديمية قرآن, حفص عن عاصم, معلم قرآن خاص, أسعار قرآن أونلاين" />
+        <meta name="description" content="باقات شهرية وسنوية لحفظ القرآن والتجويد في أكاديمية آية وحديث. أسعار بالعملة المحلية لـ 10 دول عربية. حصة فردية 1:1، معلم مجاز بالسند، تقارير أسبوعية، حصة تجريبية مجانية." />
+        <meta name="keywords" content="باقات حفظ القرآن, أسعار تجويد القرآن, باقات أكاديمية قرآن, معلم قرآن خاص, أسعار قرآن أونلاين" />
         <link rel="canonical" href="https://aye-wa-hedith.vercel.app/packages" />
         <meta property="og:title" content="الباقات والأسعار | أكاديمية آية وحديث" />
         <meta property="og:description" content="باقات حفظ القرآن والتجويد بالعملة المحلية لـ 10 دول. حصة فردية، معلم بالسند، تقارير أسبوعية، تجربة مجانية." />
@@ -42,7 +42,7 @@ export default function Packages() {
         <meta property="og:image" content="https://aye-wa-hedith.vercel.app/brand/logo.jpeg" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="الباقات والأسعار | أكاديمية آية وحديث" />
-        <meta name="twitter:description" content="باقات حفظ القرآن والتجويد برواية حفص عن عاصم. أسعار تناسب كل الدول العربية." />
+        <meta name="twitter:description" content="باقات حفظ القرآن والتجويد. أسعار تناسب كل الدول العربية." />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -50,7 +50,7 @@ export default function Packages() {
               "@context": "https://schema.org",
               "@type": "Service",
               "name": "باقات حفظ القرآن والتجويد",
-              "description": "باقات شهرية وسنوية لحفظ القرآن الكريم والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند",
+              "description": "باقات شهرية وسنوية لحفظ القرآن الكريم والتجويد مع معلمين مجازين بالسند",
               "provider": {
                 "@type": "EducationalOrganization",
                 "name": "أكاديمية آية وحديث",
@@ -75,7 +75,7 @@ export default function Packages() {
         <header className="mb-10 text-center">
           <h1 className="font-amiri text-4xl text-base-brown md:text-5xl">الباقات والأسعار</h1>
           <p className="mx-auto mt-3 max-w-2xl text-center text-secondary-text">
-            باقات شهرية وسنوية لحفظ القرآن الكريم والتجويد برواية حفص عن عاصم.
+            باقات شهرية وسنوية لحفظ القرآن الكريم والتجويد.
             اختر دولتك لتظهر الأسعار بالعملة المحلية.
           </p>
         </header>
@@ -130,9 +130,6 @@ export default function Packages() {
                 <div className="mb-4">
                   <h3 className="font-amiri text-2xl font-bold text-base-brown">{p.name}</h3>
                   <p className="text-[13px] text-secondary-text">{p.tagline}</p>
-                  <p className="mt-1 text-xs text-secondary-text">
-                    برواية حفص عن عاصم
-                  </p>
                 </div>
                 <div className="flex items-baseline justify-center gap-1 mb-6">
                   <span className="font-amiri text-4xl font-bold text-highlight">{packagePrice(p)}</span>

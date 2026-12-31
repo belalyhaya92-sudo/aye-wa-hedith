@@ -15,8 +15,8 @@ export default function Document() {
         {/* Primary SEO */}
         <title>أكاديمية آية وحديث | حفظ القرآن والتجويد أونلاين مع معلمين مجازين بالسند</title>
         <meta name="title" content="أكاديمية آية وحديث | حفظ القرآن والتجويد أونلاين مع معلمين مجازين بالسند" />
-        <meta name="description" content="أكاديمية آية وحديث: حصص فردية أونلاين في حفظ القرآن الكريم والتجويد برواية حفص عن عاصم، مع معلمين مجازين بالسند. متابعة دقيقة، تقارير أسبوعية على التليجرام، حصة تجريبية مجانية. باقات تناسب كل الأعمار من 350 ج.م/شهر." />
-        <meta name="keywords" content="حفظ القرآن, تجويد, أكاديمية قرآن, معلم قرآن, حفص عن عاصم, قرآن أونلاين, حصة تجريبية مجانية, تجويد القرآن, إجازة قرآن, متابعة حفظ" />
+        <meta name="description" content="أكاديمية آية وحديث: حصص فردية أونلاين في حفظ القرآن الكريم والتجويد مع معلمين مجازين بالسند. متابعة دقيقة، تقارير أسبوعية على التليجرام، حصة تجريبية مجانية. باقات تناسب كل الأعمار من 350 ج.م/شهر." />
+        <meta name="keywords" content="حفظ القرآن, تجويد, أكاديمية قرآن, معلم قرآن, قرآن أونلاين, حصة تجريبية مجانية, تجويد القرآن, إجازة قرآن, متابعة حفظ" />
         <meta name="author" content="أكاديمية آية وحديث" />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://aye-wa-hedith.vercel.app" />
@@ -25,7 +25,7 @@ export default function Document() {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://aye-wa-hedith.vercel.app" />
         <meta property="og:title" content="أكاديمية آية وحديث | حفظ القرآن والتجويد أونلاين" />
-        <meta property="og:description" content="حصص فردية في حفظ القرآن والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند. تقارير أسبوعية، مواعيد مرنة، حصة تجريبية مجانية." />
+        <meta property="og:description" content="حصص فردية في حفظ القرآن والتجويد مع معلمين مجازين بالسند. تقارير أسبوعية، مواعيد مرنة، حصة تجريبية مجانية." />
         <meta property="og:image" content="https://aye-wa-hedith.vercel.app/brand/logo.jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -36,7 +36,7 @@ export default function Document() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content="https://aye-wa-hedith.vercel.app" />
         <meta name="twitter:title" content="أكاديمية آية وحديث | حفظ القرآن والتجويد أونلاين" />
-        <meta name="twitter:description" content="حصص فردية في حفظ القرآن والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند. تقارير أسبوعية، مواعيد مرنة، حصة تجريبية مجانية." />
+        <meta name="twitter:description" content="حصص فردية في حفظ القرآن والتجويد مع معلمين مجازين بالسند. تقارير أسبوعية، مواعيد مرنة، حصة تجريبية مجانية." />
         <meta name="twitter:image" content="https://aye-wa-hedith.vercel.app/brand/logo.jpeg" />
 
         {/* Additional SEO */}
@@ -58,7 +58,7 @@ export default function Document() {
               "alternateName": "أكاديمية آية وحديث لحفظ القرآن والتجويد",
               "url": "https://aye-wa-hedith.vercel.app",
               "logo": "https://aye-wa-hedith.vercel.app/brand/logo.jpeg",
-              "description": "أكاديمية آية وحديث: حصص فردية أونلاين في حفظ القرآن الكريم والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند. متابعة دقيقة وتقرير تقدم أسبوعي على التليجرام.",
+              "description": "أكاديمية آية وحديث: حصص فردية أونلاين في حفظ القرآن الكريم والتجويد مع معلمين مجازين بالسند. متابعة دقيقة وتقرير تقدم أسبوعي على التليجرام.",
               "foundingDate": "2024",
               "address": {
                 "@type": "PostalAddress",
@@ -78,7 +78,7 @@ export default function Document() {
               "offers": {
                 "@type": "Offer",
                 "name": "باقات حفظ القرآن والتجويد",
-                "description": "باقات شهرية وسنوية لحفظ القرآن والتجويد برواية حفص عن عاصم",
+                "description": "باقات شهرية وسنوية لحفظ القرآن والتجويد",
                 "priceCurrency": "EGP",
                 "price": "350",
                 "availability": "https://schema.org/InStock",
@@ -87,7 +87,7 @@ export default function Document() {
               "course": [
                 {
                   "@type": "Course",
-                  "name": "حفظ القرآن الكريم برواية حفص عن عاصم",
+                  "name": "حفظ القرآن الكريم",
                   "description": "حفظ متدرج جزءاً جزءاً مع مراجعة دورية وتثبيت وربط الأجزاء المتجاورة",
                   "provider": {
                     "@type": "EducationalOrganization",

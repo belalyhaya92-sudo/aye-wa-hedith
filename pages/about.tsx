@@ -6,11 +6,11 @@ export default function About() {
     <Layout title="من نحن | أكاديمية آية وحديث">
       <Head>
         <title>من نحن | أكاديمية آية وحديث - أكاديمية قرآن أونلاين مع معلمين بالسند</title>
-        <meta name="description" content="أكاديمية آية وحديث: منصة تعليمية أونلاين متخصصة في حفظ القرآن والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند المتصل. تعرّف على رؤيتنا، منهجيتنا، وفريقنا." />
-        <meta name="keywords" content="أكاديمية قرآن, من نحن أكاديمية آية وحديث, معلمون مجازون بالسند, حفص عن عاصم, تعليم قرآن أونلاين" />
+        <meta name="description" content="أكاديمية آية وحديث: منصة تعليمية أونلاين متخصصة في حفظ القرآن والتجويد مع معلمين مجازين بالسند المتصل. تعرّف على رؤيتنا، منهجيتنا، وفريقنا." />
+        <meta name="keywords" content="أكاديمية قرآن, من نحن أكاديمية آية وحديث, معلمون مجازون بالسند, تعليم قرآن أونلاين" />
         <link rel="canonical" href="https://aye-wa-hedith.vercel.app/about" />
         <meta property="og:title" content="من نحن | أكاديمية آية وحديث" />
-        <meta property="og:description" content="منصة تعليمية لحفظ القرآن والتجويد برواية حفص عن عاصم مع معلمين بالسند. رؤيتنا، منهجيتنا، وفريقنا." />
+        <meta property="og:description" content="منصة تعليمية لحفظ القرآن والتجويد مع معلمين بالسند. رؤيتنا، منهجيتنا، وفريقنا." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://aye-wa-hedith.vercel.app/about" />
         <meta property="og:image" content="https://aye-wa-hedith.vercel.app/brand/logo.jpeg" />
@@ -21,7 +21,7 @@ export default function About() {
               "@context": "https://schema.org",
               "@type": "AboutPage",
               "name": "من نحن - أكاديمية آية وحديث",
-              "description": "منصة تعليمية أونلاين متخصصة في حفظ القرآن الكريم والتجويد برواية حفص عن عاصم",
+              "description": "منصة تعليمية أونلاين متخصصة في حفظ القرآن الكريم والتجويد",
               "url": "https://aye-wa-hedith.vercel.app/about",
               "mainEntity": {
                 "@type": "EducationalOrganization",
@@ -38,8 +38,7 @@ export default function About() {
           <h1 className="font-amiri text-4xl text-base-brown md:text-5xl">من نحن</h1>
           <div className="arabesque-divider mx-auto my-6 max-w-xs" />
           <p className="mx-auto max-w-2xl text-secondary-text text-lg">
-            أكاديمية آية وحديث — منصة تعليمية متخصصة في حفظ القرآن الكريم والتجويد أونلاين،
-            برواية حفص عن عاصم، مع معلمين مجازين بالسند المتصل إلى النبي ﷺ.
+            أكاديمية آية وحديث — منصة تعليمية متخصصة في حفظ القرآن الكريم والتجويد أونلاين مع معلمين مجازين بالسند المتصل إلى النبي ﷺ.
           </p>
         </header>
 
@@ -60,7 +59,7 @@ export default function About() {
                 <span className="text-highlight">✦</span> سند متصل
               </h3>
               <p className="text-secondary-text">
-                جميع معلمينا مجازون بالسند المتصل إلى النبي ﷺ في رواية حفص عن عاصم.
+                جميع معلمينا مجازون بالسند المتصل إلى النبي ﷺ.
                 النهل من معين صحيح يضمن صحة التلقين وصحة الأداء.
               </p>
             </article>

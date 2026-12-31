@@ -15,7 +15,7 @@ const FEATURES = [
   },
   {
     title: "أصالة",
-    text: "نقل مباشر من معلمين مجازين بالسند المتصل إلى النبي ﷺ، برواية حفص عن عاصم.",
+    text: "نقل مباشر من معلمين مجازين بالسند المتصل إلى النبي ﷺ.",
     icon: "M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5",
   },
 ];
@@ -41,7 +41,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             "name": "أكاديمية آية وحديث - حفظ القرآن والتجويد أونلاين",
-            "description": "أكاديمية آية وحديث: حصص فردية أونلاين في حفظ القرآن الكريم والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند. متابعة دقيقة، تقارير أسبوعية، حصة تجريبية مجانية.",
+            "description": "أكاديمية آية وحديث: حصص فردية أونلاين في حفظ القرآن الكريم والتجويد مع معلمين مجازين بالسند. متابعة دقيقة، تقارير أسبوعية، حصة تجريبية مجانية.",
             "url": "https://aye-wa-hedith.vercel.app",
             "inLanguage": "ar-SA",
             "potentialAction": {
@@ -70,7 +70,7 @@ export default function Home() {
             <span className="text-highlight">حصص فردية أونلاين</span> لكل الأعمار.
           </h1>
           <p className="mt-6 text-lg text-secondary-text max-w-2xl mx-auto">
-            أكاديمية آية وحديث: حفظ القرآن الكريم والتجويد برواية حفص عن عاصم مع معلمين مجازين بالسند المتصل.
+            أكاديمية آية وحديث: حفظ القرآن الكريم والتجويد مع معلمين مجازين بالسند المتصل.
             متابعة دقيقة، تقارير أسبوعية على التليجرام، مواعيد مرنة تناسب ١٠ دول عربية.
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-4">
@@ -122,7 +122,7 @@ export default function Home() {
           الباقات الأساسية — الأسعار بالعملة المحلية
         </h2>
         <p className="mt-2 text-center text-secondary-text">
-          باقات شهرية وسنوية لحفظ القرآن والتجويد برواية حفص عن عاصم. جميع الباقات تشمل: حصة فردية 1:1، معلم مجاز بالسند، تقارير أسبوعية.
+          باقات شهرية وسنوية لحفظ القرآن والتجويد. جميع الباقات تشمل: حصة فردية 1:1، معلم مجاز بالسند، تقارير أسبوعية.
         </p>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {HOME_COUNTRIES.map((country) => {
@@ -146,7 +146,6 @@ export default function Home() {
                   {basic.sessions} حصة × {basic.durationMinutes} دقيقة = {basic.hours} ساعة شهرياً
                 </p>
                 <ul className="space-y-2 text-[12px] text-secondary-text mb-7 flex-1" role="list">
-                  <li>• برواية حفص عن عاصم</li>
                   <li>• حصة فردية مباشرة 1 مع 1</li>
                   <li>• تقرير تقدم مفصل بعد كل حصة</li>
                   <li>• مواعيد مرنة تناسب دولتك ومنطقتك الزمنية</li>

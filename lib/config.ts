@@ -247,4 +247,3 @@ export const EGYPT_PACKAGES = COUNTRIES.find((c) => c.code === "EG")!.packages;
 export function packagePrice(p: Pkg): string {
   return new Intl.NumberFormat("en-US").format(p.price);
 }
-// rebuild trigger Thu Dec 31 16:09:51 EST 2026
